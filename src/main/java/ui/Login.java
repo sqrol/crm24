@@ -31,6 +31,7 @@ public class Login extends JFrame {
             @Override
             public void actionPerformed(ActionEvent e) {
                 LOGGER.info("Login button pressed");
+                new CustomersPage();
             }
         });
     }
